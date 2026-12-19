@@ -465,6 +465,293 @@ h3 {
   font-size: 0.92rem;
 }
 
+.shot-btn {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: zoom-in;
+}
+
+.shot-btn img {
+  width: 100%;
+}
+
+.rustsun-showcase .logo-tile img,
+.rustsun-showcase .shot-btn img {
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  object-position: center;
+  background: #101214;
+}
+
+.rustsun-showcase .logo-tile:first-child img,
+.rustsun-showcase .logo-tile:first-child .shot-btn img {
+  aspect-ratio: 1920 / 685;
+}
+
+.rustsun-showcase .logo-tile:nth-child(2) img,
+.rustsun-showcase .logo-tile:nth-child(2) .shot-btn img {
+  aspect-ratio: 1920 / 864;
+}
+
+.rustsun-phone-tile img,
+.rustsun-phone-tile .shot-btn img {
+  aspect-ratio: 3 / 4;
+  object-fit: contain;
+  object-position: top center;
+  background: #07110c;
+}
+
+.rustsun-cta {
+  display: flex;
+  justify-content: center;
+  margin-top: 22px;
+}
+
+.rustsun-hero {
+  padding: 28px 0 12px;
+}
+
+.rustsun-hero-frame {
+  overflow: hidden;
+  border: 1px solid var(--brass-dark);
+  border-radius: 22px;
+  box-shadow: var(--shadow), inset 0 0 0 1px rgba(228, 197, 122, 0.18);
+  background: #141414;
+}
+
+.rustsun-hero-frame img {
+  width: 100%;
+  max-height: 420px;
+  object-fit: contain;
+  background: #101214;
+}
+
+.rustsun-hero-copy {
+  padding: 28px 8px 8px;
+  text-align: center;
+}
+
+.motto-callout {
+  margin: 0 auto 22px;
+  max-width: 40rem;
+  padding: 18px 22px;
+  border: 1px solid var(--brass);
+  border-radius: 16px;
+  background:
+    linear-gradient(180deg, rgba(198, 161, 91, 0.14), rgba(196, 90, 40, 0.08)),
+    var(--bg-card);
+  box-shadow: var(--shadow);
+}
+
+.motto-callout p:last-child {
+  margin: 0;
+  color: var(--parchment);
+  font-family: var(--font-display);
+  font-size: clamp(1.05rem, 2.4vw, 1.4rem);
+  letter-spacing: 0.03em;
+}
+
+.lore-card {
+  padding: 8px 28px 12px;
+}
+
+.lore-block {
+  padding: 20px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.lore-block:last-child {
+  border-bottom: 0;
+}
+
+.lore-block p,
+.faction-card p,
+.spotlight-copy p,
+.lineup-body p,
+.lore-everyone p {
+  margin: 0 0 12px;
+  color: var(--muted);
+}
+
+.lore-block p:last-child,
+.spotlight-copy p:last-child,
+.lineup-body p:last-child,
+.lore-everyone p:last-child {
+  margin-bottom: 0;
+}
+
+.lore-factions-head {
+  margin-top: 36px;
+}
+
+.faction-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.faction-card {
+  padding: 20px;
+}
+
+.faction-card h3 {
+  color: var(--brass-bright);
+}
+
+.lore-everyone {
+  margin-top: 16px;
+  padding: 24px 28px;
+}
+
+.spotlight {
+  padding: 24px;
+}
+
+.spotlight-logo {
+  margin-bottom: 18px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #141414;
+}
+
+.spotlight-logo img {
+  width: 100%;
+  max-height: 280px;
+  object-fit: contain;
+}
+
+.spotlight-copy h3,
+.lineup-body h3 {
+  margin-bottom: 10px;
+}
+
+.spotlight-copy strong {
+  color: var(--parchment);
+}
+
+.shot-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.shot-tile,
+.phone-tile {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--bg-inset);
+}
+
+.shot-tile img,
+.phone-tile img {
+  width: 100%;
+  height: auto;
+  background: #101214;
+}
+
+.shot-tile figcaption,
+.phone-tile figcaption {
+  padding: 10px 12px 12px;
+  color: var(--parchment-dim);
+  font-size: 0.92rem;
+}
+
+.phone-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.phone-tile img {
+  aspect-ratio: 864 / 1920;
+  object-fit: contain;
+  background: #07110c;
+}
+
+.lineup-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.lineup-card img {
+  width: 100%;
+  aspect-ratio: 494 / 314;
+  object-fit: contain;
+  background: #141414;
+}
+
+.lineup-card:nth-child(3) img {
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+  object-position: top center;
+  background: #07110c;
+}
+
+.lineup-body {
+  padding: 16px 18px 20px;
+}
+
+.text-link {
+  display: inline-flex;
+  margin-top: 8px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: grid;
+  place-items: center;
+  padding: 28px;
+  background: rgba(8, 9, 11, 0.88);
+}
+
+.lightbox[hidden] {
+  display: none;
+}
+
+.lightbox-image {
+  max-width: min(1120px, 100%);
+  max-height: calc(100vh - 72px);
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border: 1px solid var(--brass);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  background: #0b0d10;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--brass);
+  border-radius: 50%;
+  background: var(--bg-card);
+  color: var(--parchment);
+  font-size: 1.6rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+body.lightbox-open {
+  overflow: hidden;
+}
+
 .bloopers {
   display: grid;
   grid-template-columns: minmax(0, 1.55fr) minmax(0, 0.75fr);
@@ -670,8 +957,15 @@ h3 {
 @media (max-width: 900px) {
   .game-grid,
   .follow-grid,
-  .rustsun-grid {
+  .rustsun-grid,
+  .faction-grid,
+  .lineup-grid,
+  .shot-grid {
     grid-template-columns: 1fr 1fr;
+  }
+
+  .phone-gallery {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
   .bloopers {
@@ -724,8 +1018,26 @@ h3 {
   .bloopers,
   .rustsun-grid,
   .slot-grid,
-  .footer-inner {
+  .footer-inner,
+  .faction-grid,
+  .lineup-grid,
+  .shot-grid,
+  .phone-gallery {
     grid-template-columns: 1fr;
+  }
+
+  .phone-gallery {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 12px;
+    padding-bottom: 8px;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .phone-tile {
+    flex: 0 0 min(78%, 280px);
+    scroll-snap-align: start;
   }
 
   .game-card {
@@ -747,8 +1059,16 @@ h3 {
     justify-content: flex-start;
   }
 
-  .hero {
+  .hero,
+  .rustsun-hero {
     padding-top: 20px;
+  }
+
+  .lore-card,
+  .lore-everyone,
+  .spotlight {
+    padding-left: 18px;
+    padding-right: 18px;
   }
 
   .section {
