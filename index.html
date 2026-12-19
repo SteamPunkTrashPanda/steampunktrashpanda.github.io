@@ -54,7 +54,7 @@
         <nav class="site-nav" id="site-nav" aria-label="Primary">
           <ul>
             <li><a href="#games">Our Games</a></li>
-            <li><a href="#rustsun">RustSun</a></li>
+            <li><a href="rustsun.html">RustSun</a></li>
             <li><a href="#bloopers">Bloopers</a></li>
             <li><a href="#follow">Follow</a></li>
             <li><a href="privacy.html">Privacy</a></li>
@@ -148,26 +148,29 @@
           <article class="card rustsun" id="rustsun">
             <div class="rustsun-head">
               <div>
-                <p class="eyebrow">Upcoming series</p>
+                <p class="eyebrow">Industrial sci-fi series</p>
                 <h3>RustSun Series</h3>
                 <p class="rustsun-copy">
-                  Ken's upcoming industrial sci-fi series: <strong>RustSun</strong>,
-                  <strong>RustSun: Assault</strong>, and <strong>RustSun: Rescue</strong>.
+                  Ken's RustSun world: <strong>RustSun: Rescue</strong> is a working chopper-rescue build,
+                  <strong>RustSun: Assault</strong> is in development, and <strong>RustLink 4000</strong>
+                  is a working Android field terminal.
                 </p>
               </div>
-              <span class="chip">Coming soon</span>
+              <span class="chip">World &amp; lore</span>
             </div>
-            <div class="rustsun-grid">
+            <div class="rustsun-grid rustsun-showcase">
               <figure class="logo-tile">
-                <img
-                  src="assets/rustsun.png"
-                  width="494"
-                  height="308"
-                  alt="RustSun logo: rusted industrial lettering over a factory skyline and orange sun"
-                />
+                <button class="shot-btn" type="button" data-lightbox>
+                  <img
+                    src="assets/rustsun/rescue-gameplay.png"
+                    width="1920"
+                    height="685"
+                    alt="RustSun: Rescue Mission 01: The Badlands gameplay with the Whirlybird helicopter"
+                  />
+                </button>
                 <figcaption>
-                  <strong>RustSun</strong>
-                  <span>The series title.</span>
+                  <strong>RustSun: Rescue</strong>
+                  <span>Leave no one behind. Working build v0.6.9.</span>
                 </figcaption>
               </figure>
               <figure class="logo-tile">
@@ -179,21 +182,26 @@
                 />
                 <figcaption>
                   <strong>RustSun: Assault</strong>
-                  <span>The Assault chapter of the series.</span>
+                  <span>Fight for the future. In development.</span>
                 </figcaption>
               </figure>
-              <figure class="logo-tile">
-                <img
-                  src="assets/rustsun-rescue.png"
-                  width="494"
-                  height="318"
-                  alt="RustSun: Rescue logo with teal Rescue banner"
-                />
+              <figure class="logo-tile rustsun-phone-tile">
+                <button class="shot-btn" type="button" data-lightbox>
+                  <img
+                    src="assets/rustsun/rustlink-stat.png"
+                    width="864"
+                    height="1920"
+                    alt="RustLink 4000 STAT tab with Ken Hazmon and the trash panda mascot"
+                  />
+                </button>
                 <figcaption>
-                  <strong>RustSun: Rescue</strong>
-                  <span>The Rescue chapter of the series.</span>
+                  <strong>RustLink 4000</strong>
+                  <span>Pip-Boy–inspired Android terminal.</span>
                 </figcaption>
               </figure>
+            </div>
+            <div class="rustsun-cta">
+              <a class="btn btn-primary" href="rustsun.html">Explore the RustSun World &amp; Lore →</a>
             </div>
           </article>
         </div>
@@ -306,6 +314,11 @@
         </div>
       </div>
     </footer>
+
+    <div class="lightbox" id="lightbox" hidden>
+      <button class="lightbox-close" type="button" aria-label="Close image">×</button>
+      <img class="lightbox-image" alt="" />
+    </div>
 
     <script src="js/main.js"></script>
   </body>
