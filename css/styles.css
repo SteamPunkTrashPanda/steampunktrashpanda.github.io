@@ -45,7 +45,8 @@ body {
     linear-gradient(180deg, #16191d 0%, var(--bg) 40%, #0f1114 100%);
 }
 
-img {
+img,
+video {
   max-width: 100%;
   height: auto;
   display: block;
@@ -297,6 +298,7 @@ h3 {
 
 .section {
   padding: 56px 0;
+  scroll-margin-top: calc(var(--header-h) + 12px);
 }
 
 .section-head {
@@ -393,7 +395,8 @@ h3 {
 
 .game-body p,
 .rustsun-copy,
-.blooper-copy p {
+.blooper-caption,
+.blooper-soon p {
   margin: 0 0 12px;
   color: var(--muted);
 }
@@ -464,12 +467,48 @@ h3 {
 
 .bloopers {
   display: grid;
-  grid-template-columns: 1.1fr 0.9fr;
+  grid-template-columns: minmax(0, 1.55fr) minmax(0, 0.75fr);
   gap: 20px;
+  align-items: start;
 }
 
 .panel {
   padding: 24px;
+}
+
+.blooper-card {
+  min-width: 0;
+}
+
+.blooper-player {
+  position: relative;
+  overflow: hidden;
+  background: #07080a;
+  border-bottom: 1px solid var(--line);
+  box-shadow: inset 0 0 0 1px rgba(228, 197, 122, 0.12);
+}
+
+.blooper-player video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  background: #07080a;
+}
+
+.blooper-body {
+  padding: 20px 22px 22px;
+}
+
+.blooper-caption {
+  margin-bottom: 0;
+}
+
+.blooper-soon {
+  min-width: 0;
+}
+
+.blooper-soon .slot {
+  margin-top: 8px;
 }
 
 .slot-grid {
@@ -630,10 +669,13 @@ h3 {
 
 @media (max-width: 900px) {
   .game-grid,
-  .bloopers,
   .follow-grid,
   .rustsun-grid {
     grid-template-columns: 1fr 1fr;
+  }
+
+  .bloopers {
+    grid-template-columns: 1fr;
   }
 
   .follow-grid {
