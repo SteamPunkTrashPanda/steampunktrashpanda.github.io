@@ -18,7 +18,7 @@ Then open `http://localhost:8080/`.
 ## Pages
 
 - `index.html` — studio home
-- `rustsun.html` — RustSun world lore, Rescue, RustLink 4000, and lineup
+- `rustsun.html` — RustSun world lore, Assault, Rescue, RustLink 4000, and lineup
 - `privacy.html` — starter privacy policy (review before Play Store launch)
 
 ## Contact

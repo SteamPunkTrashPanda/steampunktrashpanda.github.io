@@ -491,6 +491,11 @@ h3 {
   aspect-ratio: 1920 / 685;
 }
 
+.rustsun-showcase .logo-tile:nth-child(2) img,
+.rustsun-showcase .logo-tile:nth-child(2) .shot-btn img {
+  aspect-ratio: 1920 / 864;
+}
+
 .rustsun-phone-tile img,
 .rustsun-phone-tile .shot-btn img {
   aspect-ratio: 3 / 4;
