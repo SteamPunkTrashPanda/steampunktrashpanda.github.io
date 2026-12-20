@@ -900,9 +900,14 @@ h3 {
 }
 
 .universe-card.square-art img {
+  width: min(280px, calc(100% - 36px));
+  height: auto;
   aspect-ratio: 1 / 1;
+  margin: 18px auto 0;
   object-fit: contain;
   object-position: center;
+  border-radius: 14px;
+  border: 1px solid var(--brass-dark);
   background: #141414;
 }
 
