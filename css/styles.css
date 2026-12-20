@@ -867,6 +867,60 @@ h3 {
   background: var(--bg-inset);
 }
 
+.flush-hour-banner {
+  overflow: hidden;
+  border: 1px solid var(--brass-dark);
+  border-radius: 22px;
+  box-shadow: var(--shadow), inset 0 0 0 1px rgba(228, 197, 122, 0.18);
+  background: #101214;
+}
+
+.flush-hour-banner img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  object-position: center;
+  background: #101214;
+}
+
+.game-card-banner {
+  grid-template-columns: 1fr;
+}
+
+.game-emblem-banner {
+  border-right: 0;
+  border-bottom: 1px solid var(--line);
+  padding: 0;
+  background: #101214;
+}
+
+.game-emblem-banner img,
+.game-card-banner .game-emblem img {
+  width: 100%;
+  max-width: none;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 0;
+  border: 0;
+  box-shadow: none;
+  background: #101214;
+}
+
+.universe-card.banner-art img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  margin: 0;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 0;
+  border: 0;
+  background: #101214;
+}
+
 .mode-grid {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
@@ -1272,6 +1326,11 @@ body.lightbox-open {
 
   .game-emblem img {
     max-width: 220px;
+  }
+
+  .game-emblem-banner img,
+  .game-card-banner .game-emblem img {
+    max-width: none;
   }
 
   .rustsun-brand {
