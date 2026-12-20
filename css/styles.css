@@ -840,34 +840,7 @@ h3 {
   margin-top: 4px;
 }
 
-.game-art-hero-frame {
-  display: grid;
-  place-items: center;
-  padding: 28px 22px;
-  overflow: hidden;
-  border: 1px solid var(--brass-dark);
-  border-radius: 22px;
-  box-shadow: var(--shadow), inset 0 0 0 1px rgba(228, 197, 122, 0.18);
-  background:
-    radial-gradient(circle at 50% 40%, rgba(198, 161, 91, 0.16), transparent 62%),
-    #101214;
-}
-
-.game-art-hero-frame img {
-  width: min(420px, 100%);
-  height: auto;
-  aspect-ratio: 1 / 1;
-  object-fit: contain;
-  object-position: center;
-  border-radius: 16px;
-  border: 2px solid var(--brass);
-  box-shadow:
-    0 10px 22px rgba(0, 0, 0, 0.38),
-    inset 0 0 0 1px rgba(228, 197, 122, 0.22);
-  background: var(--bg-inset);
-}
-
-.flush-hour-banner {
+.game-logo-banner {
   overflow: hidden;
   border: 1px solid var(--brass-dark);
   border-radius: 22px;
@@ -875,7 +848,7 @@ h3 {
   background: #101214;
 }
 
-.flush-hour-banner img {
+.game-logo-banner img {
   width: 100%;
   height: auto;
   aspect-ratio: 16 / 9;
@@ -951,18 +924,6 @@ h3 {
 .portrait-tile-phone img,
 .portrait-tile-phone .shot-btn img {
   max-width: 390px;
-}
-
-.universe-card.square-art img {
-  width: min(280px, calc(100% - 36px));
-  height: auto;
-  aspect-ratio: 1 / 1;
-  margin: 18px auto 0;
-  object-fit: contain;
-  object-position: center;
-  border-radius: 14px;
-  border: 1px solid var(--brass-dark);
-  background: #141414;
 }
 
 .scrap-callout {
@@ -1328,6 +1289,10 @@ body.lightbox-open {
     max-width: 220px;
   }
 
+  .game-emblem-banner {
+    padding: 0;
+  }
+
   .game-emblem-banner img,
   .game-card-banner .game-emblem img {
     max-width: none;
@@ -1353,14 +1318,6 @@ body.lightbox-open {
   .hero,
   .rustsun-hero {
     padding-top: 20px;
-  }
-
-  .game-art-hero-frame {
-    padding: 20px 16px;
-  }
-
-  .game-art-hero-frame img {
-    width: min(280px, 100%);
   }
 
   .lore-card,
