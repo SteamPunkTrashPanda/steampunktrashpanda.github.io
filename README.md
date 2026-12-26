@@ -18,6 +18,7 @@ Then open `http://localhost:8080/`.
 ## Pages
 
 - `index.html` — studio home
+- `about.html` — About the Trash Panda
 - `brass-parlor.html` — About Brass Parlor
 - `flush-hour.html` — About Flush Hour
 - `rustsun.html` — RustSun world lore, Assault, Rescue, RustLink 4000, and lineup
